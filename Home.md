@@ -1,0 +1,1 @@
+**Forecaster** is a **client-server** app for financial predictions of stock market. It developed using such technologies as **.NET**, **WPF** and **MVVM** pattern
